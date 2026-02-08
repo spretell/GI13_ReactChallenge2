@@ -1,16 +1,95 @@
-# React + Vite
+### ❀ React Challenge II ‧₊˚❀༉‧₊˚.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Hi! This project is a React-based guided inquiry assignment focused on building small, focused applications using modern React tools such as hooks, client-side routing, and component-based architecture.
 
-Currently, two official plugins are available:
+The site is composed of three mini-projects (Counter, Movie Search, and To-Do List), each designed to reinforce a different set of React fundamentals while maintaining a cohesive, polished UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project was built using Vite + React and emphasizes clarity, accessibility, and clean code structure.
 
-## React Compiler
+⋆˚✿˖°
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ❀ About This Project
 
-## Expanding the ESLint configuration
+The goal was to practice core React concepts such as:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Functional components
+- React hooks (useState, useEffect, useMemo)
+- Client-side routing with React Router
+- API integration
+- Local storage persistence
+- Clean separation of concerns
+
+Each page functions as a small standalone exercise, while still living inside a single routed React application with shared layout and styling.
+
+⋆˚✿˖°
+
+### ❀ Mini Projects Included
+
+❁ Counter  
+A simple counter application using React hooks.  
+Users can increment, decrement, and reset the count.
+
+❁ Movie Search  
+A movie search app powered by The Movie Database (TMDB) API.  
+Users can search for movies, view results, and navigate to a detailed movie view using dynamic routes.
+
+❁ To-Do List  
+A full-featured to-do application that allows users to:
+
+- Add tasks
+- Edit task details and notes
+- Mark tasks as completed
+- Delete tasks
+- Filter by all / active / completed
+- Persist data using localStorage
+- Navigate between list and detail views
+
+⋆˚✿˖°
+
+### ❀ Project Features
+
+Built entirely with functional components
+
+- React Router for navigation and dynamic routes
+- TMDB API integration
+- Local storage persistence for todos
+- Smooth glass UI aesthetic
+- Subtle animations and transitions
+- Reduced-motion accessibility support
+
+Note : **This project uses the TMBD API but is not endorsed or certified by TMBD.**
+
+⋆˚✿˖°
+
+### ❀ Tech Used
+
+- React
+- Vite
+- React Router
+- JavaScript
+- HTML & CSS
+- TMDB API
+- Browser localStorage
+
+⋆˚✿˖°
+
+### ❀ Setup Instructions
+
+1. Clone the repository
+2. Run `npm install`
+3. Create a `.env` file with the following variable:
+
+   VITE_TMDB_TOKEN=YOUR_TMDB_BEARER_TOKEN
+
+4. Run `npm run dev`
+
+⋆˚✿˖°
+
+### ❀ Thank you
+
+Thank you for taking the time to check out this project! This work reflects my continued growth with React, UI design, and clean component architecture.♡
+
+Stephanie Pretell | R2H Apprentice Cohort 18  
+[linkedin](https://www.linkedin.com/in/stephaniepretell/)
+
+(ㅅ´ ˘ `)♡
